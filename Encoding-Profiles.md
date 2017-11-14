@@ -1,4 +1,10 @@
+## What does it do?
+
+Encoding profiles in the tracker are XSLT Stylesheets that get a simple flat XML of all ticket properties as input. The output of the XSL transformation is called the "jobfile". The only limitation is that the output should be XML, beside that you can basically create anything you need for your worker scripts. 
+
 ## Examples
+
+The example scripts use the XML format of the "CRS Executor" library. The format is documented [there](https://github.com/crs-tools/crs-scripts/blob/master/lib/CRS/Executor.pm).
 
 ### Empty ffmpeg profile
 
