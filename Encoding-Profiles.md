@@ -4,7 +4,7 @@ Encoding profiles in the tracker are XSLT Stylesheets that get a simple flat XML
 
 ## Examples
 
-The example scripts use the XML format of the "CRS Executor" library. The format is documented [there](https://github.com/crs-tools/crs-scripts/blob/master/lib/CRS/Executor.pm).
+The example scripts use the XML format of the "CRS Executor" library. The format is documented [there](https://github.com/crs-tools/crs-scripts/blob/master/lib/CRS/Executor.pm#L472).
 
 ### Empty ffmpeg profile
 
