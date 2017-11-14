@@ -1,5 +1,0 @@
-## Installation
-
-## Usage
-
-* [[Encoding Profiles]]
